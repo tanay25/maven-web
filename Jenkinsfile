@@ -7,7 +7,7 @@ pipeline {
     stages {
         stage('clone') {
             steps {
-              git ' '
+              git 'https://github.com/tanay25/maven-web.git'
             }
         }
         stage('build'){
